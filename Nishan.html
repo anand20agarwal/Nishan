@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Shyam Nishwart Pariwar - Nishaan Yatra Bangalore</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #8B0000 0%, #DC143C 100%);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo-symbol {
+            width: 60px;
+            height: 60px;
+            background: #FFD700;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: #8B0000;
+            border: 3px solid white;
+        }
+
+        .logo-text h1 {
+            font-size: 1.8rem;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .logo-text p {
+            font-size: 0.9rem;
+            opacity: 0.95;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+
+        nav a:hover {
+            background: rgba(255,255,255,0.2);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(139, 0, 0, 0.7), rgba(139, 0, 0, 0.7)), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23FFA500" width="1200" height="600"/><path fill="%23FFD700" d="M0 300 Q 300 200 600 300 T 1200 300 L 1200 600 L 0 600 Z"/></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 6rem 2rem;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.5);
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            color: #FFD700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            line-height: 1.8;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #FFD700;
+            color: #8B0000;
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+        }
+
+        .cta-button:hover {
+            background: #FFA500;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 215, 0, 0.6);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #8B0000;
+            margin-bottom: 3rem;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #FFD700, #FFA500);
+            border-radius: 2px;
+        }
+
+        /* Info Cards */
+        .info-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .info-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: all 0.3s;
+            border: 2px solid #FFD700;
+        }
+
+        .info-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 30px rgba(139, 0, 0, 0.2);
+        }
+
+        .info-card-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: #8B0000;
+        }
+
+        .info-card h3 {
+            color: #8B0000;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .info-card p {
+            color: #555;
+            line-height: 1.8;
+        }
+
+        /* About Section */
+        #about {
+            background: linear-gradient(135deg, #FFF5E1 0%, #FFE4B5 100%);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.9;
+            color: #333;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+        }
+
+        .highlight-box {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 5px solid #8B0000;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .highlight-box h4 {
+            color: #8B0000;
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .highlight-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .highlight-box li {
+            padding: 0.7rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .highlight-box li::before {
+            content: '🕉️';
+            position: absolute;
+            left: 0;
+        }
+
+        /* Events Section */
+        .events-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .event-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+
+        .event-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(139, 0, 0, 0.2);
+        }
+
+        .event-header {
+            background: linear-gradient(135deg, #8B0000 0%, #DC143C 100%);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .event-header h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .event-body {
+            padding: 2rem;
+        }
+
+        .event-detail {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            padding: 0.7rem;
+            background: #FFF5E1;
+            border-radius: 8px;
+        }
+
+        .event-detail-icon {
+            font-size: 1.5rem;
+            color: #8B0000;
+        }
+
+        /* Registration Form */
+        #registration {
+            background: linear-gradient(135deg, #FFF5E1 0%, #FFE4B5 100%);
+        }
+
+        .registration-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #8B0000;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #FFD700;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #8B0000;
+            box-shadow: 0 0 10px rgba(139, 0, 0, 0.1);
+        }
+
+        .submit-button {
+            width: 100%;
+            background: #8B0000;
+            color: white;
+            padding: 1rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .submit-button:hover {
+            background: #DC143C;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(139, 0, 0, 0.3);
+        }
+
+        /* Contact Section */
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            border-top: 4px solid #8B0000;
+        }
+
+        .contact-card-icon {
+            font-size: 2.5rem;
+            color: #8B0000;
+            margin-bottom: 1rem;
+        }
+
+        .contact-card h3 {
+            color: #8B0000;
+            margin-bottom: 1rem;
+        }
+
+        .contact-card p {
+            color: #555;
+            word-wrap: break-word;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #8B0000 0%, #DC143C 100%);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        .mantra {
+            font-style: italic;
+            color: #FFD700;
+            font-size: 1.1rem;
+            margin-top: 1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                justify-content: center;
+                margin-top: 1rem;
+            }
+
+            .hero h2 {
+                font-size: 2rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .registration-form {
+                padding: 2rem 1.5rem;
+            }
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            background: #4CAF50;
+            color: white;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-symbol">🕉️</div>
+                <div class="logo-text">
+                    <h1>Shree Shyam Nishwart Pariwar</h1>
+                    <p>निशान यात्रा सेवा समिति</p>
+                </div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#registration">Register</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h2>जय श्याम बाबा</h2>
+        <p class="hero-subtitle">Shree Shyam Nishaan Yatra</p>
+        <p>Join us in our devotional journey every Sunday from Shri Mookambika Temple to Shyam Mandir. Experience the divine blessings of Shyam Baba through our monthly Nishaan Yatra and special celebrations.</p>
+        <a href="#registration" class="cta-button">Register for Yatra</a>
+    </section>
+
+    <!-- Info Cards -->
+    <section>
+        <div class="info-cards">
+            <div class="info-card">
+                <div class="info-card-icon">📅</div>
+                <h3>Every Sunday</h3>
+                <p>Join our weekly Nishaan Yatra every Sunday at 9:00 AM sharp from Bannergatta Road, Bangalore</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon">🚩</div>
+                <h3>Route</h3>
+                <p>From Shri Mookambika Temple to Shyam Mandir with devotional chanting and bhajans</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon">👥</div>
+                <h3>Participation</h3>
+                <p>50+ devotees every Sunday, 400+ during special celebrations. Pre-registration required</p>
+            </div>
+            <div class="info-card">
+                <div class="info-card-icon">🎉</div>
+                <h3>Special Events</h3>
+                <p>Grand celebrations on Shyam Baba's Birthday and Fagun with flowers Holi</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Shree Shyam Nishwart Pariwar</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Established in 2022, Shree Shyam Nishwart Pariwar is a devoted community of Shyam Baba's devotees in Bangalore, dedicated to spreading the divine love and blessings of Khatu Shyam Ji through our monthly Nishaan Yatra.</p>
+                <p>Our journey began with a small group of devotees who shared a common vision - to create a platform where people could come together in devotion, experience the divine energy of Shyam Baba, and strengthen their spiritual connection.</p>
+                <p>Today, we are proud to organize regular Nishaan Yatras every Sunday, bringing together devotees from all walks of life in a celebration of faith, unity, and devotion.</p>
+            </div>
+            <div class="highlight-box">
+                <h4>Our Mission</h4>
+                <ul>
+                    <li>Organize devotional Nishaan Yatra every Sunday</li>
+                    <li>Celebrate Shyam Baba's divine presence</li>
+                    <li>Create a spiritual community of devotees</li>
+                    <li>Spread the message of love and devotion</li>
+                    <li>Organize grand celebrations during special occasions</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events">
+        <h2 class="section-title">Our Events & Celebrations</h2>
+        <div class="events-grid">
+            <div class="event-card">
+                <div class="event-header">
+                    <h3>🚩 Weekly Nishaan Yatra</h3>
+                </div>
+                <div class="event-body">
+                    <div class="event-detail">
+                        <span class="event-detail-icon">📅</span>
+                        <div>
+                            <strong>When:</strong> Every Sunday
+                        </div>
+                    </div>
+                    <div class="event-detail">
+                        <span class="event-detail-icon">⏰</span>
+                        <div>
+                            <strong>Time:</strong> 9:00 AM
+                        </div>
+                    </div>
+                    <div class="event-detail">
+                        <span class="event-detail-icon">📍</span>
+                        <div>
+                            <strong>Route:</strong> Shri Mookambika Temple to Shyam Mandir
+                        </div>
+                    </div>
+                    <div class="event-detail">
+                        <span class="event-detail-icon">👥</span>
+                        <div>
+                            <strong>Participation:</strong> 50+ devotees
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <div class="event-header">
+                    <h3>🎂 Shyam Baba's Birthday</h3>
+                </div>
+                <div class="event-body">
+                    <div class="event-detail">
+                        <span class="event-detail-icon">📅</span>
+                        <div>
+                            <strong>When:</strong> As per Hindu Calendar (Usually Shravan Ashtami)
+                        </div>
+                    </div>
+                    <div class="event-detail">
+                        <span class="event-detail-icon">🎉</span>
+                        <div>
+                            <strong>Celebration:</strong> Grand Nishaan Yatra with special decorations
+                        </div>
+                    </div>
+                    <div class="event-detail">
+                        <span class="event-detail-icon">👥</span>
+                        <div>
+                            <strong>Participation:</strong> 400+ devotees
+                        </div>
+                    </div>
+                    <div class="event-detail">
+                        <span class="event-detail-icon">🎊</span>
+                        <div>
+                            <strong>Special:</strong> Devotional programs, Bhajans, and Prasad distribution
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-card">
+                <div class="event-header">
+                    <h3>🌸 Fagun Celebration</h3>
+                </div>
+                <div class="event-body">
+                    <div class="event-detail">
+                        <span class="event-detail-icon">📅</span>
+                        <div>
+                            <strong>When:</strong> Fagun Month (February-March)
+                        </div>
+                    </div>
+                    <div class="event-detail">
+                        <span class="event-detail-icon">💐</span>
+                        <div>
+                            <strong>Special:</strong> Flowers Holi Celebration
+                        </div>
+                    </div>
+                    <div class="event-detail">
+                        <span class="event-detail-icon">👥</span>
+                        <div>
+                            <strong>Participation:</strong> 400+ devotees
+                        </div>
+                    </div>
+                    <div class="event-detail">
+                        <span class="event-detail-icon">🎊</span>
+                        <div>
+                            <strong>Activities:</strong> Grand Yatra, Flowers celebration, Cultural programs
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="registration">
+        <h2 class="section-title">Register for Nishaan Yatra</h2>
+        <div class="registration-form">
+            <div class="success-message" id="successMessage">
+                🙏 Your registration has been submitted successfully! We will contact you soon. Jai Shyam Baba! 🙏
+            </div>
+            <form id="yatraForm">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email (optional)">
+                </div>
+
+                <div class="form-group">
+                    <label for="event">Select Event *</label>
+                    <select id="event" name="event" required>
+                        <option value="">-- Select Event --</option>
+                        <option value="sunday">Weekly Sunday Yatra</option>
+                        <option value="birthday">Shyam Baba's Birthday Celebration</option>
+                        <option value="fagun">Fagun Celebration</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="participants">Number of Participants *</label>
+                    <input type="number" id="participants" name="participants" min="1" required placeholder="How many people will join?">
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea id="address" name="address" rows="3" placeholder="Enter your address (optional)"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message / Special Requirements</label>
+                    <textarea id="message" name="message" rows="3" placeholder="Any message or special requirements (optional)"></textarea>
+                </div>
+
+                <button type="submit" class="submit-button">Register Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-info">
+            <div class="contact-card">
+                <div class="contact-card-icon">📍</div>
+                <h3>Address</h3>
+                <p>Bannergatta Road<br>Bangalore, Karnataka<br>India</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card-icon">📞</div>
+                <h3>Phone</h3>
+                <p>+91 98765 43210<br>+91 87654 32109</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card-icon">📧</div>
+                <h3>Email</h3>
+                <p>info@shyamnishwartpariwar.org<br>contact@shyamnishwartpariwar.org</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-card-icon">💬</div>
+                <h3>WhatsApp</h3>
+                <p>+91 98765 43210<br>For quick enquiries</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Shree Shyam Nishwart Pariwar. All rights reserved.</p>
+        <p>Established in 2022 | Bannergatta Road, Bangalore</p>
+        <p class="mantra">🕉️ "बाबा श्याम तेरी शरण में आया हूँ" 🕉️</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">Jai Shyam Baba | जय श्याम बाबा</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission handler
+        document.getElementById('yatraForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,
+                event: document.getElementById('event').value,
+                participants: document.getElementById('participants').value,
+                address: document.getElementById('address').value,
+                message: document.getElementById('message').value
+            };
+
+            // Here you would normally send this data to a server
+            console.log('Form Data:', formData);
+
+            // Show success message
+            const successMessage = document.getElementById('successMessage');
+            successMessage.classList.add('show');
+
+            // Reset form
+            this.reset();
+
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                successMessage.classList.remove('show');
+            }, 5000);
+
+            // Scroll to success message
+            successMessage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards
+        document.querySelectorAll('.info-card, .event-card, .contact-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
